@@ -2,6 +2,8 @@
 
 This ESLint plugin disallows imports from index files to enforce better module structure and avoid potential issues with circular dependencies.
 
+> Compatible with ESLint 8.x and above.
+
 ## Installation
 
 To install the plugin, you need to have ESLint already installed in your project. If you don't have ESLint installed, you can install it using npm or yarn:
